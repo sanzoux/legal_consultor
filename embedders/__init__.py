@@ -1,17 +1,14 @@
+# embedders/__init__.py
 """
-Embedders package for Ollama embedding models
+Embedders package for RAG pipeline with remote Ollama support.
 """
 
-from .nomic_embedder import NomicEmbedder, embed_with_nomic, nomic_embedder
-from .qwen_embedder import QwenEmbedder, embed_with_qwen, qwen_embedder
 from .base_embedder import BaseEmbedder
+from .nomic_embedder import NomicEmbedder
+from .qwen_embedder import QwenEmbedder
 
 __all__ = [
-    'BaseEmbedder',
-    'NomicEmbedder',
-    'QwenEmbedder',
-    'embed_with_nomic',
-    'embed_with_qwen',
-    'nomic_embedder',
-    'qwen_embedder'
+    "BaseEmbedder",
+    "NomicEmbedder",
+    "QwenEmbedder",
 ]

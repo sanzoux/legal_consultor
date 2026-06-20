@@ -9,7 +9,7 @@ from pathlib import Path
 import numpy as np
 from datetime import datetime
 
-from ..chunkers.markdown_chunker import MarkdownChunker, Chunk
+from ..legal_chunker.markdown_chunker import MarkdownChunker, Chunk
 from ..embedders import NomicEmbedder, QwenEmbedder
 from ..utils.helpers import cosine_similarity
 
