@@ -1,0 +1,16 @@
+LEGAL DOCUMENT CHUNKS SUMMARY
+==================================================
+
+CHUNK 1
+Type: preface
+Articles: None
+Hierarchy: Root
+Size: 443220 characters
+------------------------------
+## CODE PENAL 
+Version consolidée en date du 5 juillet 2018 
+## **PREFACE** 
+A l’initiative de l’association de diffusion de l’information juridique et judiciaire, et grâce à la synergie d’efforts d’un nombre de compétences judiciaires et administratives dans un travail collectif,  entre les années 2004 à 2009,  furent publiées des versions consolidées du code pénal tel qu’il a été modifié et complété, et ce suite à la compilation de l’ensemble des modifications et ajouts  qui ont y été introdui
+
+==================================================
+
