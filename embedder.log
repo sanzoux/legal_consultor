@@ -55,7 +55,7 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    [2/708] preface:preface-2 (1213 chars)
-   ❌ Failed to save to Qdrant: timed out
+   ✅ Embedded and saved to Qdrant
 
    [3/708] preface:preface-3 (391 chars)
    ✅ Embedded and saved to Qdrant
@@ -82,8 +82,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 10/708 chunks processed
-   📊 Saved: 9 chunks to Qdrant
-   ⏱️  Elapsed: 278.6s
+   📊 Saved: 10 chunks to Qdrant
+   ⏱️  Elapsed: 186.6s
 
    [11/708] dahir_approbation:art-8 (1420 chars)
    ✅ Embedded and saved to Qdrant
@@ -116,8 +116,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 20/708 chunks processed
-   📊 Saved: 19 chunks to Qdrant
-   ⏱️  Elapsed: 550.8s
+   📊 Saved: 20 chunks to Qdrant
+   ⏱️  Elapsed: 452.3s
 
    [21/708] dahir_approbation:art-267-4 (2064 chars)
    ✅ Embedded and saved to Qdrant
@@ -150,8 +150,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 30/708 chunks processed
-   📊 Saved: 29 chunks to Qdrant
-   ⏱️  Elapsed: 797.8s
+   📊 Saved: 30 chunks to Qdrant
+   ⏱️  Elapsed: 682.4s
 
    [31/708] dahir_approbation:art-276 (648 chars)
    ✅ Embedded and saved to Qdrant
@@ -184,8 +184,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 40/708 chunks processed
-   📊 Saved: 39 chunks to Qdrant
-   ⏱️  Elapsed: 1004.7s
+   📊 Saved: 40 chunks to Qdrant
+   ⏱️  Elapsed: 882.4s
 
    [41/708] dahir_approbation:art-286 (487 chars)
    ✅ Embedded and saved to Qdrant
@@ -218,8 +218,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 50/708 chunks processed
-   📊 Saved: 49 chunks to Qdrant
-   ⏱️  Elapsed: 1259.4s
+   📊 Saved: 50 chunks to Qdrant
+   ⏱️  Elapsed: 1132.2s
 
    [51/708] dahir_approbation:art-299-1 (1093 chars)
    ✅ Embedded and saved to Qdrant
@@ -252,8 +252,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 60/708 chunks processed
-   📊 Saved: 59 chunks to Qdrant
-   ⏱️  Elapsed: 1478.4s
+   📊 Saved: 60 chunks to Qdrant
+   ⏱️  Elapsed: 1343.5s
 
    [61/708] dahir_approbation:art-308-1 (772 chars)
    ✅ Embedded and saved to Qdrant
@@ -286,8 +286,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 70/708 chunks processed
-   📊 Saved: 69 chunks to Qdrant
-   ⏱️  Elapsed: 1692.3s
+   📊 Saved: 70 chunks to Qdrant
+   ⏱️  Elapsed: 1555.2s
 
    [71/708] dahir_approbation:art-308-11 (765 chars)
    ✅ Embedded and saved to Qdrant
@@ -320,8 +320,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 80/708 chunks processed
-   📊 Saved: 79 chunks to Qdrant
-   ⏱️  Elapsed: 1854.3s
+   📊 Saved: 80 chunks to Qdrant
+   ⏱️  Elapsed: 1715.1s
 
    [81/708] dahir_approbation:art-310 (692 chars)
    ✅ Embedded and saved to Qdrant
@@ -354,8 +354,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 90/708 chunks processed
-   📊 Saved: 89 chunks to Qdrant
-   ⏱️  Elapsed: 2000.1s
+   📊 Saved: 90 chunks to Qdrant
+   ⏱️  Elapsed: 1858.4s
 
    [91/708] dahir_approbation:art-320 (510 chars)
    ✅ Embedded and saved to Qdrant
@@ -388,8 +388,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 100/708 chunks processed
-   📊 Saved: 99 chunks to Qdrant
-   ⏱️  Elapsed: 2150.8s
+   📊 Saved: 100 chunks to Qdrant
+   ⏱️  Elapsed: 2006.9s
 
    [101/708] dahir_approbation:art-328 (318 chars)
    ✅ Embedded and saved to Qdrant
@@ -422,8 +422,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 110/708 chunks processed
-   📊 Saved: 109 chunks to Qdrant
-   ⏱️  Elapsed: 2285.4s
+   📊 Saved: 110 chunks to Qdrant
+   ⏱️  Elapsed: 2138.9s
 
    [111/708] dahir_approbation:art-338 (586 chars)
    ✅ Embedded and saved to Qdrant
@@ -456,8 +456,8 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    📊 Progress: 120/708 chunks processed
-   📊 Saved: 119 chunks to Qdrant
-   ⏱️  Elapsed: 2454.3s
+   📊 Saved: 120 chunks to Qdrant
+   ⏱️  Elapsed: 2303.8s
 
    [121/708] dahir_approbation:art-348 (1115 chars)
    ✅ Embedded and saved to Qdrant
@@ -475,451 +475,3 @@ nohup: ignoring input
    ✅ Embedded and saved to Qdrant
 
    [126/708] dahir_approbation:art-353 (687 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [127/708] dahir_approbation:art-354 (692 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [128/708] dahir_approbation:art-355 (733 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [129/708] dahir_approbation:art-356 (274 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [130/708] dahir_approbation:art-357 (913 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 130/708 chunks processed
-   📊 Saved: 129 chunks to Qdrant
-   ⏱️  Elapsed: 2642.7s
-
-   [131/708] dahir_approbation:art-358 (535 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [132/708] dahir_approbation:art-359 (349 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [133/708] dahir_approbation:art-360 (1135 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [134/708] dahir_approbation:art-361 (1223 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [135/708] dahir_approbation:art-362 (723 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [136/708] dahir_approbation:art-363 (423 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [137/708] dahir_approbation:art-364 (814 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [138/708] dahir_approbation:art-365 (974 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [139/708] dahir_approbation:art-366 (703 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [140/708] dahir_approbation:art-367 (426 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 140/708 chunks processed
-   📊 Saved: 139 chunks to Qdrant
-   ⏱️  Elapsed: 2835.7s
-
-   [141/708] dahir_approbation:art-368 (437 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [142/708] dahir_approbation:art-369 (598 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [143/708] dahir_approbation:art-370 (588 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [144/708] dahir_approbation:art-371 (981 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [145/708] dahir_approbation:art-372 (723 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [146/708] dahir_approbation:art-373 (814 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [147/708] dahir_approbation:art-374 (726 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [148/708] dahir_approbation:art-375 (438 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [149/708] dahir_approbation:art-376 (273 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [150/708] dahir_approbation:art-377 (402 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 150/708 chunks processed
-   📊 Saved: 149 chunks to Qdrant
-   ⏱️  Elapsed: 3008.3s
-
-   [151/708] dahir_approbation:art-378 (999 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [152/708] dahir_approbation:art-379 (435 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [153/708] dahir_approbation:art-380 (400 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [154/708] dahir_approbation:art-381 (685 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [155/708] dahir_approbation:art-382 (676 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [156/708] dahir_approbation:art-383 (377 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [157/708] dahir_approbation:art-384 (641 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [158/708] dahir_approbation:art-385 (386 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [159/708] dahir_approbation:art-386 (337 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [160/708] dahir_approbation:art-387 (674 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 160/708 chunks processed
-   📊 Saved: 159 chunks to Qdrant
-   ⏱️  Elapsed: 3170.4s
-
-   [161/708] dahir_approbation:art-388 (622 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [162/708] dahir_approbation:art-389 (680 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [163/708] dahir_approbation:art-390 (659 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [164/708] dahir_approbation:art-391 (644 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [165/708] dahir_approbation:art-392 (575 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [166/708] dahir_approbation:art-393 (270 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [167/708] dahir_approbation:art-394 (402 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [168/708] dahir_approbation:art-395 (334 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [169/708] dahir_approbation:art-396 (304 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [170/708] dahir_approbation:art-397 (598 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 170/708 chunks processed
-   📊 Saved: 169 chunks to Qdrant
-   ⏱️  Elapsed: 3318.8s
-
-   [171/708] dahir_approbation:art-398 (441 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [172/708] dahir_approbation:art-399 (295 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [173/708] dahir_approbation:art-400 (803 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [174/708] dahir_approbation:art-401 (731 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [175/708] dahir_approbation:art-402 (540 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [176/708] dahir_approbation:art-403 (474 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [177/708] dahir_approbation:art-404 (1107 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [178/708] dahir_approbation:art-405 (627 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [179/708] dahir_approbation:art-406 (588 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [180/708] dahir_approbation:art-407 (766 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 180/708 chunks processed
-   📊 Saved: 179 chunks to Qdrant
-   ⏱️  Elapsed: 3519.4s
-
-   [181/708] dahir_approbation:art-408 (676 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [182/708] dahir_approbation:art-409 (674 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [183/708] dahir_approbation:art-410 (845 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [184/708] dahir_approbation:art-411 (994 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [185/708] dahir_approbation:art-412 (306 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [186/708] dahir_approbation:art-413 (1198 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [187/708] dahir_approbation:art-414 (765 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [188/708] dahir_approbation:art-415 (494 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [189/708] dahir_approbation:art-416 (293 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [190/708] dahir_approbation:art-417 (488 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 190/708 chunks processed
-   📊 Saved: 189 chunks to Qdrant
-   ⏱️  Elapsed: 3717.3s
-
-   [191/708] dahir_approbation:art-418 (518 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [192/708] dahir_approbation:art-419 (288 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [193/708] dahir_approbation:art-420 (455 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [194/708] dahir_approbation:art-421 (718 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [195/708] dahir_approbation:art-422 (195 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [196/708] dahir_approbation:art-423 (486 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [197/708] dahir_approbation:art-424 (329 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [198/708] dahir_approbation:art-425 (442 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [199/708] dahir_approbation:art-426 (381 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [200/708] dahir_approbation:art-427 (367 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 200/708 chunks processed
-   📊 Saved: 199 chunks to Qdrant
-   ⏱️  Elapsed: 3836.6s
-
-   [201/708] dahir_approbation:art-428 (387 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [202/708] dahir_approbation:art-429 (518 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [203/708] dahir_approbation:art-429-1 (604 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [204/708] dahir_approbation:art-430 (551 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [205/708] dahir_approbation:art-431 (829 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [206/708] dahir_approbation:art-431-1 (944 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [207/708] dahir_approbation:art-431-2 (678 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [208/708] dahir_approbation:art-431-3 (372 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [209/708] dahir_approbation:art-431-4 (1071 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [210/708] dahir_approbation:art-431-5 (811 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 210/708 chunks processed
-   📊 Saved: 209 chunks to Qdrant
-   ⏱️  Elapsed: 4010.4s
-
-   [211/708] dahir_approbation:art-432 (404 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [212/708] dahir_approbation:art-433 (582 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [213/708] dahir_approbation:art-434 (437 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [214/708] dahir_approbation:art-435 (447 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [215/708] dahir_approbation:art-436 (1408 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [216/708] dahir_approbation:art-436-1 (805 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [217/708] dahir_approbation:art-437 (684 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [218/708] dahir_approbation:art-438 (403 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [219/708] dahir_approbation:art-439 (489 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [220/708] dahir_approbation:art-440 (1575 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 220/708 chunks processed
-   📊 Saved: 219 chunks to Qdrant
-   ⏱️  Elapsed: 4205.8s
-
-   [221/708] dahir_approbation:art-441 (858 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [222/708] dahir_approbation:art-442 (364 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [223/708] dahir_approbation:art-443 (314 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [224/708] dahir_approbation:art-444 (1881 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [225/708] dahir_approbation:art-444-1 (310 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [226/708] dahir_approbation:art-444-2 (313 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [227/708] dahir_approbation:art-445 (3394 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [228/708] dahir_approbation:art-446 (1638 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [229/708] dahir_approbation:art-447 (1106 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [230/708] dahir_approbation:art-447-1 (811 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 230/708 chunks processed
-   📊 Saved: 229 chunks to Qdrant
-   ⏱️  Elapsed: 4503.8s
-
-   [231/708] dahir_approbation:art-447-2 (659 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [232/708] dahir_approbation:art-447-3 (625 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [233/708] dahir_approbation:art-448 (464 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [234/708] dahir_approbation:art-448.1 (2510 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [235/708] dahir_approbation:art-448.2 (344 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [236/708] dahir_approbation:art-448.3 (358 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [237/708] dahir_approbation:art-448.4 (305 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [238/708] dahir_approbation:art-448.5 (599 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [239/708] dahir_approbation:art-448.6 (542 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [240/708] dahir_approbation:art-448.7 (625 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 240/708 chunks processed
-   📊 Saved: 239 chunks to Qdrant
-   ⏱️  Elapsed: 4691.9s
-
-   [241/708] dahir_approbation:art-448.8 (673 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [242/708] dahir_approbation:art-448.9 (773 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [243/708] dahir_approbation:art-448.10 (553 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [244/708] dahir_approbation:art-448.11 (265 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [245/708] dahir_approbation:art-448.12 (1015 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [246/708] dahir_approbation:art-448.13 (556 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [247/708] dahir_approbation:art-448.14 (473 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [248/708] dahir_approbation:art-449 (574 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [249/708] dahir_approbation:art-450 (725 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [250/708] dahir_approbation:art-451 (760 chars)
-   ✅ Embedded and saved to Qdrant
-
-   📊 Progress: 250/708 chunks processed
-   📊 Saved: 249 chunks to Qdrant
-   ⏱️  Elapsed: 4858.5s
-
-   [251/708] dahir_approbation:art-452 (420 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [252/708] dahir_approbation:art-453 (980 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [253/708] dahir_approbation:art-454 (484 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [254/708] dahir_approbation:art-455 (1635 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [255/708] dahir_approbation:art-456 (669 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [256/708] dahir_approbation:art-457 (575 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [257/708] dahir_approbation:art-458 (472 chars)
-   ✅ Embedded and saved to Qdrant
-
-   [258/708] dahir_approbation:art-459 (1014 chars)
